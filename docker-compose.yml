@@ -19,7 +19,6 @@ services:
 
   app:
     build: .
-    image: 3-tier-nodejs-mysql-docker-app
     depends_on:
       mysql:
         condition: service_healthy
